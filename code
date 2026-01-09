@@ -1,0 +1,11 @@
+#Sample lottery system 
+#can have variations also like whenever a guess is wrong you can print like too low or too high try again
+import random
+search_num = random.randint(1,6)
+while True:
+  guess = int(input("Enter your Guess:"))
+  if guess !=  secret_num:
+    print("Loser ,Try again")
+  else:
+    print("You Win")
+    break
